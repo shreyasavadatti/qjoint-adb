@@ -1,0 +1,1885 @@
+{
+  "scenarios_exact_vs_mps": {
+    "adb-base": {
+      "exact": {
+        "term_expected_principal_loss_usd": 10063513.348954106,
+        "term_joint_attachment_probability": 0.044137768730843456,
+        "term_portfolio_loss_exceedance_probability": 0.012046720907534034,
+        "term_portfolio_stop_loss_usd": 282354.69856614096,
+        "term_both_bonds_exhausted_probability": 3.163304630917887e-05
+      },
+      "mps": {
+        "term_expected_principal_loss_usd": 10063513.348952567,
+        "term_joint_attachment_probability": 0.04413776873084385,
+        "term_portfolio_loss_exceedance_probability": 0.01204672090752679,
+        "term_portfolio_stop_loss_usd": 282354.69856538315,
+        "term_both_bonds_exhausted_probability": 3.163304630867897e-05
+      },
+      "mps_max_bond": 9,
+      "mps_max_rel_err": 1.5803046971600073e-11,
+      "exact_ms": 11.851,
+      "mps_ms": 1.332
+    },
+    "adb-independent": {
+      "exact": {
+        "term_expected_principal_loss_usd": 10063513.348954104,
+        "term_joint_attachment_probability": 0.027156372630856667,
+        "term_portfolio_loss_exceedance_probability": 0.007185934925690382,
+        "term_portfolio_stop_loss_usd": 171266.44543380645,
+        "term_both_bonds_exhausted_probability": 3.923917930752887e-06
+      },
+      "mps": {
+        "term_expected_principal_loss_usd": 10063513.348954104,
+        "term_joint_attachment_probability": 0.027156372630856684,
+        "term_portfolio_loss_exceedance_probability": 0.007185934925690795,
+        "term_portfolio_stop_loss_usd": 171266.4454338246,
+        "term_both_bonds_exhausted_probability": 3.923917930753032e-06
+      },
+      "mps_max_bond": 1,
+      "mps_max_rel_err": 1.0603822692181042e-13,
+      "exact_ms": 10.968,
+      "mps_ms": 0.712
+    },
+    "adb-common-shock": {
+      "exact": {
+        "term_expected_principal_loss_usd": 10063513.348954108,
+        "term_joint_attachment_probability": 0.050525670312933146,
+        "term_portfolio_loss_exceedance_probability": 0.016066409986690608,
+        "term_portfolio_stop_loss_usd": 385043.370223468,
+        "term_both_bonds_exhausted_probability": 4.400154217606906e-05
+      },
+      "mps": {
+        "term_expected_principal_loss_usd": 10063513.348953528,
+        "term_joint_attachment_probability": 0.05052567031294425,
+        "term_portfolio_loss_exceedance_probability": 0.016066409986690403,
+        "term_portfolio_stop_loss_usd": 385043.37022346904,
+        "term_both_bonds_exhausted_probability": 4.4001542176065404e-05
+      },
+      "mps_max_bond": 10,
+      "mps_max_rel_err": 2.1973444741038314e-13,
+      "exact_ms": 11.065,
+      "mps_ms": 1.02
+    },
+    "adb-rain-stress": {
+      "exact": {
+        "term_expected_principal_loss_usd": 11170505.731674112,
+        "term_joint_attachment_probability": 0.07046389659987556,
+        "term_portfolio_loss_exceedance_probability": 0.01321503888359316,
+        "term_portfolio_stop_loss_usd": 306285.7963275198,
+        "term_both_bonds_exhausted_probability": 6.924565668457718e-05
+      },
+      "mps": {
+        "term_expected_principal_loss_usd": 11170505.731673997,
+        "term_joint_attachment_probability": 0.07046389659987562,
+        "term_portfolio_loss_exceedance_probability": 0.013215038883593122,
+        "term_portfolio_stop_loss_usd": 306285.7963275056,
+        "term_both_bonds_exhausted_probability": 6.924565668455113e-05
+      },
+      "mps_max_bond": 10,
+      "mps_max_rel_err": 3.7616737917030694e-13,
+      "exact_ms": 11.049,
+      "mps_ms": 0.981
+    },
+    "adb-rain-cover": {
+      "exact": {
+        "term_expected_principal_loss_usd": 9970051.441960663,
+        "term_joint_attachment_probability": 0.044137768730843456,
+        "term_portfolio_loss_exceedance_probability": 0.006997089316821912,
+        "term_portfolio_stop_loss_usd": 170927.46112726908,
+        "term_both_bonds_exhausted_probability": 3.163304630917887e-05
+      },
+      "mps": {
+        "term_expected_principal_loss_usd": 9970051.441959128,
+        "term_joint_attachment_probability": 0.04413776873084385,
+        "term_portfolio_loss_exceedance_probability": 0.006997089316814001,
+        "term_portfolio_stop_loss_usd": 170927.4611265237,
+        "term_both_bonds_exhausted_probability": 3.163304630867897e-05
+      },
+      "mps_max_bond": 9,
+      "mps_max_rel_err": 1.5803046971600073e-11,
+      "exact_ms": 11.005,
+      "mps_ms": 0.959
+    }
+  },
+  "convergence_adb_base": {
+    "monte_carlo": {
+      "term_expected_principal_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.09121386654108173,
+          "q25_rel_err": 0.053133009980026236,
+          "q75_rel_err": 0.13221505918320564,
+          "rmse_rel": 0.10795538107494684
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.08685438113369684,
+          "q25_rel_err": 0.0462170881802816,
+          "q75_rel_err": 0.11681362778976465,
+          "rmse_rel": 0.10016246407297848
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.03990766586171808,
+          "q25_rel_err": 0.0293582303177261,
+          "q75_rel_err": 0.0655037716818414,
+          "rmse_rel": 0.06169298283352444
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.037545973313671294,
+          "q25_rel_err": 0.015499717172737373,
+          "q75_rel_err": 0.04834166407869534,
+          "rmse_rel": 0.043635546543289994
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.015651342043032652,
+          "q25_rel_err": 0.006508362364227182,
+          "q75_rel_err": 0.025044773144220895,
+          "rmse_rel": 0.02591619630436596
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.018388441338258038,
+          "q25_rel_err": 0.006472554247328716,
+          "q75_rel_err": 0.029587765723844375,
+          "rmse_rel": 0.022672176848568485
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.011121684236158896,
+          "q25_rel_err": 0.004975258653162812,
+          "q75_rel_err": 0.023911377238763666,
+          "rmse_rel": 0.018297619190692335
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.008437924031932414,
+          "q25_rel_err": 0.002818192083415769,
+          "q75_rel_err": 0.015092495720214354,
+          "rmse_rel": 0.014091213320626478
+        }
+      ],
+      "term_joint_attachment_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.20348828201111974,
+          "q25_rel_err": 0.06201562398517367,
+          "q75_rel_err": 0.36724804700185326,
+          "rmse_rel": 0.2992930451924354
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.1947675769833204,
+          "q25_rel_err": 0.07073632901297304,
+          "q75_rel_err": 0.24773893301050198,
+          "rmse_rel": 0.22283716708830506
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.07073632901297304,
+          "q25_rel_err": 0.039890298485482555,
+          "q75_rel_err": 0.16929109636565634,
+          "rmse_rel": 0.15766932553466712
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.0829699706238417,
+          "q25_rel_err": 0.04861100351328192,
+          "q75_rel_err": 0.11498698001235527,
+          "rmse_rel": 0.11094557593467456
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.04425065099938223,
+          "q25_rel_err": 0.02409364777393336,
+          "q75_rel_err": 0.0669614659295849,
+          "rmse_rel": 0.06808123626187099
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.038507465641751865,
+          "q25_rel_err": 0.0132428390067954,
+          "q75_rel_err": 0.05313313749227795,
+          "rmse_rel": 0.04776755145894697
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.017976826968499032,
+          "q25_rel_err": 0.005982966577209252,
+          "q75_rel_err": 0.0326304260558964,
+          "rmse_rel": 0.03218516641342975
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.01784297274027396,
+          "q25_rel_err": 0.008230069948271631,
+          "q75_rel_err": 0.02951905215750234,
+          "rmse_rel": 0.026211532897183906
+        }
+      ],
+      "term_portfolio_loss_exceedance_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.297033451669666,
+          "q25_rel_err": 0.027224911247750495,
+          "q75_rel_err": 0.351483274165167,
+          "rmse_rel": 0.48172280911390364
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.24319377218806237,
+          "q25_rel_err": 0.148516725834833,
+          "q75_rel_err": 0.43224279338757243,
+          "rmse_rel": 0.3876720125626744
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.18935409270645875,
+          "q25_rel_err": 0.10828950197710462,
+          "q75_rel_err": 0.297033451669666,
+          "rmse_rel": 0.24589904195515652
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.10133073841169266,
+          "q25_rel_err": 0.027224911247750495,
+          "q75_rel_err": 0.21596886094031187,
+          "rmse_rel": 0.2058999810384649
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.09119766457052339,
+          "q25_rel_err": 0.038640068719849735,
+          "q75_rel_err": 0.13331711507307908,
+          "rmse_rel": 0.12990488278940357
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.06079844304701559,
+          "q25_rel_err": 0.04907821406796768,
+          "q75_rel_err": 0.12065077277161752,
+          "rmse_rel": 0.09356795367512488
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.05255759585067366,
+          "q25_rel_err": 0.02374552946504451,
+          "q75_rel_err": 0.08042354891388914,
+          "rmse_rel": 0.06828607237733102
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.03293248998380011,
+          "q25_rel_err": 0.011086911863974837,
+          "q75_rel_err": 0.06871876933562504,
+          "rmse_rel": 0.0473324852167845
+        }
+      ],
+      "term_portfolio_stop_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.5187955990953215,
+          "q25_rel_err": 0.08947075810017507,
+          "q75_rel_err": 0.7624026244652822,
+          "rmse_rel": 0.6270388918542407
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.3199239527754482,
+          "q25_rel_err": 0.1629668013053456,
+          "q75_rel_err": 0.5417305541324661,
+          "rmse_rel": 0.432586472376303
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.3026307661389375,
+          "q25_rel_err": 0.11588583320838969,
+          "q75_rel_err": 0.42650395679482944,
+          "rmse_rel": 0.3428862358768887
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.1642852730468518,
+          "q25_rel_err": 0.11541053805494113,
+          "q75_rel_err": 0.31625989198707366,
+          "rmse_rel": 0.3042076496197429
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.14374961391599533,
+          "q25_rel_err": 0.09318852574796936,
+          "q75_rel_err": 0.20902065209693932,
+          "rmse_rel": 0.1751423807302475
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.08838993393539314,
+          "q25_rel_err": 0.044162408503225364,
+          "q75_rel_err": 0.14038831763328743,
+          "rmse_rel": 0.11212622775209062
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.03782884576736719,
+          "q25_rel_err": 0.02023289462518979,
+          "q75_rel_err": 0.09690142423305076,
+          "rmse_rel": 0.0818818964821416
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.05022576519788806,
+          "q25_rel_err": 0.02077330670758075,
+          "q75_rel_err": 0.07820836969385583,
+          "rmse_rel": 0.07157990555871772
+        }
+      ],
+      "term_both_bonds_exhausted_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.0
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.0
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 5.5416965206111275
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 3.8504736196928424
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.9854496317772727
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 2.8589490024733792,
+          "rmse_rel": 1.8415201509209296
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 0.9294745012366894,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.3873453972018943
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.9294745012366894,
+          "q25_rel_err": 0.03526274938165528,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 0.9924401635883404
+        }
+      ]
+    },
+    "scrambled_sobol": {
+      "term_expected_principal_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.03978636596548186,
+          "q25_rel_err": 0.014072615677681925,
+          "q75_rel_err": 0.06258891874361239,
+          "rmse_rel": 0.062239120900114034
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.017956040071520935,
+          "q25_rel_err": 0.00848916502225596,
+          "q75_rel_err": 0.03251019990558815,
+          "rmse_rel": 0.027145129763259956
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.012493889312331193,
+          "q25_rel_err": 0.0065465389681965535,
+          "q75_rel_err": 0.022140886491670703,
+          "rmse_rel": 0.018176873834167155
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.005940039487015427,
+          "q25_rel_err": 0.002306525742768082,
+          "q75_rel_err": 0.010397810673696703,
+          "rmse_rel": 0.009233486656179254
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.006095319785870315,
+          "q25_rel_err": 0.0023180328012380033,
+          "q75_rel_err": 0.0074332740730283986,
+          "rmse_rel": 0.006419509064170922
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.0026874156327860886,
+          "q25_rel_err": 0.0014234460664958426,
+          "q75_rel_err": 0.0038779412509995993,
+          "rmse_rel": 0.0039802714791664735
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.001758848495425265,
+          "q25_rel_err": 0.0006253173967702607,
+          "q75_rel_err": 0.002418551874407515,
+          "rmse_rel": 0.002480832558329062
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.0008375922151836548,
+          "q25_rel_err": 0.00045121918232623776,
+          "q75_rel_err": 0.0014917448547276068,
+          "rmse_rel": 0.0013583932689202843
+        }
+      ],
+      "term_joint_attachment_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.15051692598393815,
+          "q25_rel_err": 0.06201562398517367,
+          "q75_rel_err": 0.20348828201111974,
+          "rmse_rel": 0.20533897264430345
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.1062662749845559,
+          "q25_rel_err": 0.03536816450648652,
+          "q75_rel_err": 0.18588509049042468,
+          "rmse_rel": 0.1725351948064519
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.08850130199876446,
+          "q25_rel_err": 0.039890298485482555,
+          "q75_rel_err": 0.14498559460901536,
+          "rmse_rel": 0.14099266770713478
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.04978198237430502,
+          "q25_rel_err": 0.0264856780135908,
+          "q75_rel_err": 0.07031262104755784,
+          "rmse_rel": 0.06656156436176235
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.0264856780135908,
+          "q25_rel_err": 0.015423015263745241,
+          "q75_rel_err": 0.050367471804816565,
+          "rmse_rel": 0.048897944318086826
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.01659399412476834,
+          "q25_rel_err": 0.006702310235945877,
+          "q75_rel_err": 0.03754834076343636,
+          "rmse_rel": 0.030510423332149962
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.01265734957628385,
+          "q25_rel_err": 0.008085143079676572,
+          "q75_rel_err": 0.018908024609943258,
+          "rmse_rel": 0.016983989279586918
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.008988413484249516,
+          "q25_rel_err": 0.004360352513899682,
+          "q75_rel_err": 0.012233641610868656,
+          "rmse_rel": 0.0100982560524291
+        }
+      ],
+      "term_portfolio_loss_exceedance_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.351483274165167,
+          "q25_rel_err": 0.027224911247750495,
+          "q75_rel_err": 0.6757416370825835,
+          "rmse_rel": 0.5586397261956191
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.297033451669666,
+          "q25_rel_err": 0.13490427021095774,
+          "q75_rel_err": 0.5,
+          "rmse_rel": 0.3860996846789599
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.2704186834358129,
+          "q25_rel_err": 0.148516725834833,
+          "q75_rel_err": 0.33787081854129175,
+          "rmse_rel": 0.3020772153793095
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.0943719748462807,
+          "q25_rel_err": 0.05383967948160363,
+          "q75_rel_err": 0.18935409270645875,
+          "rmse_rel": 0.14874871918647325
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.0639727533227729,
+          "q25_rel_err": 0.027224911247750495,
+          "q75_rel_err": 0.11463812252861923,
+          "rmse_rel": 0.09733173055778944
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.05066536920584633,
+          "q25_rel_err": 0.0243865712805095,
+          "q75_rel_err": 0.07694416713118316,
+          "rmse_rel": 0.06535677188420169
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.032291448168335124,
+          "q25_rel_err": 0.017412358314313724,
+          "q75_rel_err": 0.05635749854111213,
+          "rmse_rel": 0.052070350746402184
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.022173823727949675,
+          "q25_rel_err": 0.010774115656634251,
+          "q75_rel_err": 0.028506994878680466,
+          "rmse_rel": 0.027311015328856176
+        }
+      ],
+      "term_portfolio_stop_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.4984975875411892,
+          "q25_rel_err": 0.3082725345395714,
+          "q75_rel_err": 0.8703011002261697,
+          "rmse_rel": 0.6922125530332558
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.4725578075864232,
+          "q25_rel_err": 0.2924817603618714,
+          "q75_rel_err": 0.5390936106494536,
+          "rmse_rel": 0.5347157355759726
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.2680443928659161,
+          "q25_rel_err": 0.15845956392891336,
+          "q75_rel_err": 0.46841845164460005,
+          "rmse_rel": 0.39086161805862296
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.11240571313731965,
+          "q25_rel_err": 0.06028850565106323,
+          "q75_rel_err": 0.2909793479030607,
+          "rmse_rel": 0.2514183664378327
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.10483994398384622,
+          "q25_rel_err": 0.06832956995798521,
+          "q75_rel_err": 0.1629668013053456,
+          "rmse_rel": 0.16086997403446102
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.05296038407431407,
+          "q25_rel_err": 0.025637015449099385,
+          "q75_rel_err": 0.12729960386754224,
+          "rmse_rel": 0.1025199414077476
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.026717839613881307,
+          "q25_rel_err": 0.012396919430520872,
+          "q75_rel_err": 0.04943142630653722,
+          "rmse_rel": 0.05125833882069149
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.03093859171688245,
+          "q25_rel_err": 0.019557379522201088,
+          "q75_rel_err": 0.041846943339471726,
+          "rmse_rel": 0.033699352082112506
+        }
+      ],
+      "term_both_bonds_exhausted_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 31.640596670754654
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 15.713549158323135
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 7.773081798946088
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 3.8504736196928424
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 3.2947054175297312
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.7855990759508718
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.3035395351379178
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 0.9294745012366894,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.1036216156914151
+        }
+      ]
+    },
+    "stratified": {
+      "term_expected_principal_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.02483955170146787,
+          "q25_rel_err": 0.014960609920015286,
+          "q75_rel_err": 0.04748768266554694,
+          "rmse_rel": 0.04437379828533425
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.033319721061315595,
+          "q25_rel_err": 0.015513681940616447,
+          "q75_rel_err": 0.044999417217200785,
+          "rmse_rel": 0.04239067866571358
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.010436512764971595,
+          "q25_rel_err": 0.006575167783468153,
+          "q75_rel_err": 0.023147658516554842,
+          "rmse_rel": 0.023368130184849848
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.00849961171692465,
+          "q25_rel_err": 0.005290648346573049,
+          "q75_rel_err": 0.018011387596232876,
+          "rmse_rel": 0.015402514890367645
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.007510602886548427,
+          "q25_rel_err": 0.005236609395824602,
+          "q75_rel_err": 0.012623820085723299,
+          "rmse_rel": 0.010069271541947639
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.006287874725249883,
+          "q25_rel_err": 0.004136567473047395,
+          "q75_rel_err": 0.012437233170699984,
+          "rmse_rel": 0.009426498628392751
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.004019297061782557,
+          "q25_rel_err": 0.0024407265573215195,
+          "q75_rel_err": 0.007150841650880191,
+          "rmse_rel": 0.006863224830989211
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.0028858775536398937,
+          "q25_rel_err": 0.002111484270702866,
+          "q75_rel_err": 0.0057893323842951126,
+          "rmse_rel": 0.005175307228107988
+        }
+      ],
+      "term_joint_attachment_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.11577152623815927,
+          "q25_rel_err": 0.07157969357782273,
+          "q75_rel_err": 0.19048527978151888,
+          "rmse_rel": 0.15549662273438497
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.05681462290090465,
+          "q25_rel_err": 0.029468246104126718,
+          "q75_rel_err": 0.13996310975780363,
+          "rmse_rel": 0.12032292891558727
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.04215046908359099,
+          "q25_rel_err": 0.024262984152726277,
+          "q75_rel_err": 0.07049927123736677,
+          "rmse_rel": 0.07030751424679155
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.0378988247598549,
+          "q25_rel_err": 0.017951039996403424,
+          "q75_rel_err": 0.0605637427925782,
+          "rmse_rel": 0.052467931516455873
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.03393775812191228,
+          "q25_rel_err": 0.02188724104856928,
+          "q75_rel_err": 0.04310708665153257,
+          "rmse_rel": 0.040526273363507656
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.020130281570384455,
+          "q25_rel_err": 0.010571679922515741,
+          "q75_rel_err": 0.031401884166544,
+          "rmse_rel": 0.026747609601644115
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.016141188262606077,
+          "q25_rel_err": 0.0062745724933605486,
+          "q75_rel_err": 0.02711558876990012,
+          "rmse_rel": 0.022263325299841978
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.006282530981655177,
+          "q25_rel_err": 0.0035852416910296257,
+          "q75_rel_err": 0.011216942134734155,
+          "rmse_rel": 0.008546433902451798
+        }
+      ],
+      "term_portfolio_loss_exceedance_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.16683902819555052,
+          "q25_rel_err": 0.08348090493352339,
+          "q75_rel_err": 0.3377419934009768,
+          "rmse_rel": 0.2537558666710138
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.1389215762021885,
+          "q25_rel_err": 0.0835636475774212,
+          "q75_rel_err": 0.25698138776377655,
+          "rmse_rel": 0.21778291265661423
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.07430208092628729,
+          "q25_rel_err": 0.03131226983370963,
+          "q75_rel_err": 0.11081787428832374,
+          "rmse_rel": 0.12818184349491923
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.06270993812538028,
+          "q25_rel_err": 0.04138912706140935,
+          "q75_rel_err": 0.07616690969507325,
+          "rmse_rel": 0.09945005946272203
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.04335442627195192,
+          "q25_rel_err": 0.030825521424087093,
+          "q75_rel_err": 0.08776490557066652,
+          "rmse_rel": 0.0685441384457172
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.030366000027754837,
+          "q25_rel_err": 0.01233424779879355,
+          "q75_rel_err": 0.0665764762762767,
+          "rmse_rel": 0.053743064528668734
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.028203437689222573,
+          "q25_rel_err": 0.02089333698580503,
+          "q75_rel_err": 0.04816537897084189,
+          "rmse_rel": 0.040972984938904625
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.01669246094763431,
+          "q25_rel_err": 0.0076220149248493315,
+          "q75_rel_err": 0.024373443909999813,
+          "rmse_rel": 0.021909668638027183
+        }
+      ],
+      "term_portfolio_stop_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.29621688373763133,
+          "q25_rel_err": 0.14842813470862798,
+          "q75_rel_err": 0.4143481724209176,
+          "rmse_rel": 0.3684851889835704
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.24209249838578195,
+          "q25_rel_err": 0.06577200676331846,
+          "q75_rel_err": 0.39163581062953334,
+          "rmse_rel": 0.33116522844898977
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.14934489940148632,
+          "q25_rel_err": 0.07248390850021921,
+          "q75_rel_err": 0.23971461631761998,
+          "rmse_rel": 0.20664845975057558
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.0851851340625173,
+          "q25_rel_err": 0.03920775633213417,
+          "q75_rel_err": 0.17486530460820554,
+          "rmse_rel": 0.1501411157756279
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.08765531451314919,
+          "q25_rel_err": 0.044390543536747464,
+          "q75_rel_err": 0.12287309674086523,
+          "rmse_rel": 0.11196661205383196
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.031620297635642995,
+          "q25_rel_err": 0.0064933899498499995,
+          "q75_rel_err": 0.05231336120147974,
+          "rmse_rel": 0.05660689534369567
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.035241734696715286,
+          "q25_rel_err": 0.01901624384500565,
+          "q75_rel_err": 0.05955006299765661,
+          "rmse_rel": 0.05020014140805384
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.015348215928701173,
+          "q25_rel_err": 0.009079338601776388,
+          "q75_rel_err": 0.02237213946261745,
+          "rmse_rel": 0.020222841770730044
+        }
+      ],
+      "term_both_bonds_exhausted_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 1.0
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 3.1896557316583665
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.0,
+          "rmse_rel": 3.0017282815764434
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 2.8033283513621,
+          "rmse_rel": 2.3405927067768006
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 1.0,
+          "q75_rel_err": 1.2038069501775974,
+          "rmse_rel": 1.4664510839773153
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 0.10140126272502369,
+          "q75_rel_err": 1.2028025254500474,
+          "rmse_rel": 1.3598885705455932
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.44920883754569746,
+          "q25_rel_err": 0.10158232490860508,
+          "q75_rel_err": 0.9130754267595895,
+          "rmse_rel": 0.6456495005524321
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.4492332204227751,
+          "q25_rel_err": 0.22462705340597336,
+          "q75_rel_err": 0.6015008315609347,
+          "rmse_rel": 0.6809621098666161
+        }
+      ]
+    },
+    "importance_sampling": {
+      "term_expected_principal_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.05140273871510273,
+          "q25_rel_err": 0.023188074091687157,
+          "q75_rel_err": 0.08035514736969371,
+          "rmse_rel": 0.06757347453966724
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.031839295973747,
+          "q25_rel_err": 0.007961028923413771,
+          "q75_rel_err": 0.05958279617871441,
+          "rmse_rel": 0.04732753431571518
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.023139257222802207,
+          "q25_rel_err": 0.01216910806410506,
+          "q75_rel_err": 0.03403602826053238,
+          "rmse_rel": 0.034105303710103604
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.015750217666764207,
+          "q25_rel_err": 0.0066830381987829255,
+          "q75_rel_err": 0.023088806146949237,
+          "rmse_rel": 0.02177813818969596
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.013651351219916435,
+          "q25_rel_err": 0.004667314211272052,
+          "q75_rel_err": 0.01650862642111403,
+          "rmse_rel": 0.0153027610975756
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.008291668641194848,
+          "q25_rel_err": 0.003765407480341836,
+          "q75_rel_err": 0.010110738891516619,
+          "rmse_rel": 0.011692323447496305
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.006452496672880283,
+          "q25_rel_err": 0.0034275985640480323,
+          "q75_rel_err": 0.010597176061965193,
+          "rmse_rel": 0.008880363569386717
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.004835582442254649,
+          "q25_rel_err": 0.0008139421187718371,
+          "q75_rel_err": 0.008511301372850784,
+          "rmse_rel": 0.0062373509131571124
+        }
+      ],
+      "term_joint_attachment_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.13003554112052107,
+          "q25_rel_err": 0.08991222869325702,
+          "q75_rel_err": 0.20812803553363887,
+          "rmse_rel": 0.22225173638515422
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.10366804841645591,
+          "q25_rel_err": 0.027672068236904303,
+          "q75_rel_err": 0.20836674076139022,
+          "rmse_rel": 0.19672382912223632
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.0786757364919693,
+          "q25_rel_err": 0.05560869028649644,
+          "q75_rel_err": 0.19695733797962417,
+          "rmse_rel": 0.1489699932440061
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.06529992764424605,
+          "q25_rel_err": 0.03127356425458761,
+          "q75_rel_err": 0.11240196403811079,
+          "rmse_rel": 0.08970705398354764
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.0478182421020521,
+          "q25_rel_err": 0.026631066534664988,
+          "q75_rel_err": 0.07559677987084316,
+          "rmse_rel": 0.06219338271620399
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.026228125093185284,
+          "q25_rel_err": 0.01117766409123849,
+          "q75_rel_err": 0.038375684746421286,
+          "rmse_rel": 0.034196606674460235
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.020183267485080147,
+          "q25_rel_err": 0.010775764841108103,
+          "q75_rel_err": 0.028056890012362452,
+          "rmse_rel": 0.024452629338145293
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.011255120963923025,
+          "q25_rel_err": 0.006880628694777589,
+          "q75_rel_err": 0.01999460067876594,
+          "rmse_rel": 0.015297525784091263
+        }
+      ],
+      "term_portfolio_loss_exceedance_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.18491271105726015,
+          "q25_rel_err": 0.11086593344674218,
+          "q75_rel_err": 0.24745502854959237,
+          "rmse_rel": 0.21273498609725439
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.11939242912087764,
+          "q25_rel_err": 0.08477209802254224,
+          "q75_rel_err": 0.1949436870791087,
+          "rmse_rel": 0.16326823648086425
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.0811520187642012,
+          "q25_rel_err": 0.0378961710687323,
+          "q75_rel_err": 0.11286932393799326,
+          "rmse_rel": 0.09864242742943412
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.06326611960123757,
+          "q25_rel_err": 0.04215593898371989,
+          "q75_rel_err": 0.0910563836645163,
+          "rmse_rel": 0.07858560246558227
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.04255202038659314,
+          "q25_rel_err": 0.026593853000820435,
+          "q75_rel_err": 0.06294910269640527,
+          "rmse_rel": 0.049072774114540404
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.024545239207439527,
+          "q25_rel_err": 0.01055613984899913,
+          "q75_rel_err": 0.037279386238801664,
+          "rmse_rel": 0.032627754911656814
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.01809543945539433,
+          "q25_rel_err": 0.010605956863026827,
+          "q75_rel_err": 0.029457285153855314,
+          "rmse_rel": 0.026303145087266746
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.011504339010409087,
+          "q25_rel_err": 0.006127784524841679,
+          "q75_rel_err": 0.021718249672834453,
+          "rmse_rel": 0.021117779088265336
+        }
+      ],
+      "term_portfolio_stop_loss_usd": [
+        {
+          "queries": 256,
+          "median_rel_err": 0.14387142860241484,
+          "q25_rel_err": 0.07807082909522728,
+          "q75_rel_err": 0.2272992712107526,
+          "rmse_rel": 0.1948015720726009
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.09404815521791578,
+          "q25_rel_err": 0.04309890148969646,
+          "q75_rel_err": 0.13973220692016866,
+          "rmse_rel": 0.137012148847436
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.07748290678314143,
+          "q25_rel_err": 0.03482790857207123,
+          "q75_rel_err": 0.11626891227756528,
+          "rmse_rel": 0.10774524757101413
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.057082678597025385,
+          "q25_rel_err": 0.03725386513900778,
+          "q75_rel_err": 0.09963502441486191,
+          "rmse_rel": 0.09144987521985641
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.044265452731016695,
+          "q25_rel_err": 0.019528538014605745,
+          "q75_rel_err": 0.07429243455973997,
+          "rmse_rel": 0.05878911474806421
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.024638014878624367,
+          "q25_rel_err": 0.011549276329111617,
+          "q75_rel_err": 0.047949305521961035,
+          "rmse_rel": 0.03859475950292496
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.020985421565462042,
+          "q25_rel_err": 0.0061336149259990915,
+          "q75_rel_err": 0.029721676361930356,
+          "rmse_rel": 0.027343096716461148
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.015374430285675556,
+          "q25_rel_err": 0.003765617102552983,
+          "q75_rel_err": 0.029109257466912376,
+          "rmse_rel": 0.023261144451295877
+        }
+      ],
+      "term_both_bonds_exhausted_probability": [
+        {
+          "queries": 256,
+          "median_rel_err": 1.0,
+          "q25_rel_err": 0.6822755085465533,
+          "q75_rel_err": 1.127492491127833,
+          "rmse_rel": 5.28948816640086
+        },
+        {
+          "queries": 512,
+          "median_rel_err": 0.7414749301806327,
+          "q25_rel_err": 0.3332214075853881,
+          "q75_rel_err": 0.9843738819346907,
+          "rmse_rel": 2.5466233059292516
+        },
+        {
+          "queries": 1024,
+          "median_rel_err": 0.4205508089559978,
+          "q25_rel_err": 0.19100712171799591,
+          "q75_rel_err": 0.7036819584081424,
+          "rmse_rel": 1.609226427408002
+        },
+        {
+          "queries": 2048,
+          "median_rel_err": 0.3513340795636264,
+          "q25_rel_err": 0.1987835348939305,
+          "q75_rel_err": 0.6922770711416006,
+          "rmse_rel": 0.8307576169015428
+        },
+        {
+          "queries": 4096,
+          "median_rel_err": 0.27278073066601083,
+          "q25_rel_err": 0.13773874989567841,
+          "q75_rel_err": 0.4805698823009899,
+          "rmse_rel": 0.4385975686964982
+        },
+        {
+          "queries": 8192,
+          "median_rel_err": 0.1895732979818927,
+          "q25_rel_err": 0.10595293113469655,
+          "q75_rel_err": 0.30532660014521085,
+          "rmse_rel": 0.276688111507454
+        },
+        {
+          "queries": 16384,
+          "median_rel_err": 0.13825564495211387,
+          "q25_rel_err": 0.07558586954865339,
+          "q75_rel_err": 0.2536038276639177,
+          "rmse_rel": 0.2978828096132587
+        },
+        {
+          "queries": 32768,
+          "median_rel_err": 0.10472616219699665,
+          "q25_rel_err": 0.02878381461762391,
+          "q75_rel_err": 0.1627148843123036,
+          "rmse_rel": 0.17822082067578304
+        }
+      ]
+    },
+    "iqae": {
+      "term_expected_principal_loss_usd": [
+        {
+          "queries": 254,
+          "budget_cap": 256,
+          "median_rel_err": 0.09148614465642955,
+          "q25_rel_err": 0.04835879644366459,
+          "q75_rel_err": 0.2157157020444524,
+          "rmse_rel": 0.22184967014184537,
+          "median_max_k": 3
+        },
+        {
+          "queries": 504,
+          "budget_cap": 512,
+          "median_rel_err": 0.06479910618946395,
+          "q25_rel_err": 0.03402867103061809,
+          "q75_rel_err": 0.08921556939164661,
+          "rmse_rel": 0.0842497509087685,
+          "median_max_k": 4
+        },
+        {
+          "queries": 1011,
+          "budget_cap": 1024,
+          "median_rel_err": 0.021547404501678635,
+          "q25_rel_err": 0.014639709905917949,
+          "q75_rel_err": 0.041605321640866715,
+          "rmse_rel": 0.035217773706549445,
+          "median_max_k": 10
+        },
+        {
+          "queries": 2016,
+          "budget_cap": 2048,
+          "median_rel_err": 0.009624183221268564,
+          "q25_rel_err": 0.004926581887766964,
+          "q75_rel_err": 0.018414253515462956,
+          "rmse_rel": 0.017516902727855298,
+          "median_max_k": 26
+        },
+        {
+          "queries": 4060,
+          "budget_cap": 4096,
+          "median_rel_err": 0.004795727863451325,
+          "q25_rel_err": 0.0015249128604095425,
+          "q75_rel_err": 0.007960005727792496,
+          "rmse_rel": 0.009987267186302945,
+          "median_max_k": 50
+        },
+        {
+          "queries": 8071,
+          "budget_cap": 8192,
+          "median_rel_err": 0.003804082206719118,
+          "q25_rel_err": 0.001632852106791513,
+          "q75_rel_err": 0.006026546575734105,
+          "rmse_rel": 0.00854872892263675,
+          "median_max_k": 120
+        },
+        {
+          "queries": 16127,
+          "budget_cap": 16384,
+          "median_rel_err": 0.001612552987186028,
+          "q25_rel_err": 0.0010752238440937876,
+          "q75_rel_err": 0.0027790026561854775,
+          "rmse_rel": 0.00771554444491151,
+          "median_max_k": 272
+        },
+        {
+          "queries": 32240,
+          "budget_cap": 32768,
+          "median_rel_err": 0.0007496313416613769,
+          "q25_rel_err": 0.0003448462488624943,
+          "q75_rel_err": 0.001084559361127339,
+          "rmse_rel": 0.007525022371950254,
+          "median_max_k": 512
+        }
+      ],
+      "term_joint_attachment_probability": [
+        {
+          "queries": 255,
+          "budget_cap": 256,
+          "median_rel_err": 0.10166588890228498,
+          "q25_rel_err": 0.036125745322056285,
+          "q75_rel_err": 0.20710757746273067,
+          "rmse_rel": 0.20897365041761268,
+          "median_max_k": 2
+        },
+        {
+          "queries": 505,
+          "budget_cap": 512,
+          "median_rel_err": 0.07080551693249486,
+          "q25_rel_err": 0.029898194495948136,
+          "q75_rel_err": 0.08879802852747729,
+          "rmse_rel": 0.09818976715580797,
+          "median_max_k": 5
+        },
+        {
+          "queries": 1017,
+          "budget_cap": 1024,
+          "median_rel_err": 0.03301142236997272,
+          "q25_rel_err": 0.01687878006037628,
+          "q75_rel_err": 0.05362799402274165,
+          "rmse_rel": 0.04764567046776382,
+          "median_max_k": 13
+        },
+        {
+          "queries": 2030,
+          "budget_cap": 2048,
+          "median_rel_err": 0.01207859637542931,
+          "q25_rel_err": 0.00782746134366731,
+          "q75_rel_err": 0.01819402422675474,
+          "rmse_rel": 0.018111038751312942,
+          "median_max_k": 28
+        },
+        {
+          "queries": 4048,
+          "budget_cap": 4096,
+          "median_rel_err": 0.006183500050945378,
+          "q25_rel_err": 0.002434868510880731,
+          "q75_rel_err": 0.013620900635481836,
+          "rmse_rel": 0.01061907031918819,
+          "median_max_k": 61
+        },
+        {
+          "queries": 8062,
+          "budget_cap": 8192,
+          "median_rel_err": 0.003899161132010204,
+          "q25_rel_err": 0.0019036232951615288,
+          "q75_rel_err": 0.006816198350956368,
+          "rmse_rel": 0.005201420144828831,
+          "median_max_k": 139
+        },
+        {
+          "queries": 16157,
+          "budget_cap": 16384,
+          "median_rel_err": 0.0021980062772520882,
+          "q25_rel_err": 0.0007360445309886172,
+          "q75_rel_err": 0.002702015750051374,
+          "rmse_rel": 0.002445040092129808,
+          "median_max_k": 298
+        },
+        {
+          "queries": 32247,
+          "budget_cap": 32768,
+          "median_rel_err": 0.000847722521396958,
+          "q25_rel_err": 0.0003648789434446858,
+          "q75_rel_err": 0.0015988691110787436,
+          "rmse_rel": 0.0012199726528295985,
+          "median_max_k": 420
+        }
+      ],
+      "term_portfolio_loss_exceedance_probability": [
+        {
+          "queries": 255,
+          "budget_cap": 256,
+          "median_rel_err": 0.2735572493664365,
+          "q25_rel_err": 0.2091281581949548,
+          "q75_rel_err": 0.7650275316174621,
+          "rmse_rel": 0.6546316894545473,
+          "median_max_k": 2
+        },
+        {
+          "queries": 504,
+          "budget_cap": 512,
+          "median_rel_err": 0.14393360718884993,
+          "q25_rel_err": 0.08310650718367939,
+          "q75_rel_err": 0.36370673011244997,
+          "rmse_rel": 0.27115285590436866,
+          "median_max_k": 4
+        },
+        {
+          "queries": 1014,
+          "budget_cap": 1024,
+          "median_rel_err": 0.03886976959283271,
+          "q25_rel_err": 0.013182995095913528,
+          "q75_rel_err": 0.07214673715169098,
+          "rmse_rel": 0.10208307521224616,
+          "median_max_k": 11
+        },
+        {
+          "queries": 2026,
+          "budget_cap": 2048,
+          "median_rel_err": 0.03328963715543487,
+          "q25_rel_err": 0.018256996500081116,
+          "q75_rel_err": 0.061155303884563555,
+          "rmse_rel": 0.04660207994501431,
+          "median_max_k": 25
+        },
+        {
+          "queries": 4044,
+          "budget_cap": 4096,
+          "median_rel_err": 0.013701608325983192,
+          "q25_rel_err": 0.006433074529908905,
+          "q75_rel_err": 0.020289894631239418,
+          "rmse_rel": 0.018841774151638846,
+          "median_max_k": 67
+        },
+        {
+          "queries": 8070,
+          "budget_cap": 8192,
+          "median_rel_err": 0.00750364410161548,
+          "q25_rel_err": 0.005471398706490136,
+          "q75_rel_err": 0.010896134885039892,
+          "rmse_rel": 0.010523073724567586,
+          "median_max_k": 146
+        },
+        {
+          "queries": 16110,
+          "budget_cap": 16384,
+          "median_rel_err": 0.002971763656966416,
+          "q25_rel_err": 0.0020377851662923933,
+          "q75_rel_err": 0.006127421537607012,
+          "rmse_rel": 0.005027615143218173,
+          "median_max_k": 305
+        },
+        {
+          "queries": 32270,
+          "budget_cap": 32768,
+          "median_rel_err": 0.0012675241534279796,
+          "q25_rel_err": 0.0006640461922537524,
+          "q75_rel_err": 0.0020364750425402563,
+          "rmse_rel": 0.0018938432887942638,
+          "median_max_k": 652
+        }
+      ],
+      "term_portfolio_stop_loss_usd": [
+        {
+          "queries": 253,
+          "budget_cap": 256,
+          "median_rel_err": 1.166024657626635,
+          "q25_rel_err": 0.7008052011759112,
+          "q75_rel_err": 1.9953072087706354,
+          "rmse_rel": 1.5643639681297072,
+          "median_max_k": 3
+        },
+        {
+          "queries": 509,
+          "budget_cap": 512,
+          "median_rel_err": 0.35775133223027333,
+          "q25_rel_err": 0.20296545362843924,
+          "q75_rel_err": 0.5880770205272188,
+          "rmse_rel": 0.595726568052521,
+          "median_max_k": 6
+        },
+        {
+          "queries": 1011,
+          "budget_cap": 1024,
+          "median_rel_err": 0.13407983337326426,
+          "q25_rel_err": 0.07636993741571851,
+          "q75_rel_err": 0.23231245677270318,
+          "rmse_rel": 0.20054648098763325,
+          "median_max_k": 18
+        },
+        {
+          "queries": 2030,
+          "budget_cap": 2048,
+          "median_rel_err": 0.07234856954940579,
+          "q25_rel_err": 0.02883692786105302,
+          "q75_rel_err": 0.10553776229241285,
+          "rmse_rel": 0.08699995157521621,
+          "median_max_k": 20
+        },
+        {
+          "queries": 4046,
+          "budget_cap": 4096,
+          "median_rel_err": 0.027414800590989975,
+          "q25_rel_err": 0.011239773524044755,
+          "q75_rel_err": 0.05033511592587504,
+          "rmse_rel": 0.04284727273755467,
+          "median_max_k": 47
+        },
+        {
+          "queries": 8086,
+          "budget_cap": 8192,
+          "median_rel_err": 0.011351618127301878,
+          "q25_rel_err": 0.004770602163338251,
+          "q75_rel_err": 0.019983970533726535,
+          "rmse_rel": 0.024293094191166393,
+          "median_max_k": 100
+        },
+        {
+          "queries": 16156,
+          "budget_cap": 16384,
+          "median_rel_err": 0.005124622511938043,
+          "q25_rel_err": 0.0015157265217628632,
+          "q75_rel_err": 0.010361761649975357,
+          "rmse_rel": 0.0215472025016715,
+          "median_max_k": 230
+        },
+        {
+          "queries": 32086,
+          "budget_cap": 32768,
+          "median_rel_err": 0.003321767483285147,
+          "q25_rel_err": 0.0017914404965192277,
+          "q75_rel_err": 0.006387809976886506,
+          "rmse_rel": 0.022521597548654196,
+          "median_max_k": 513
+        }
+      ],
+      "term_both_bonds_exhausted_probability": [
+        {
+          "queries": 253,
+          "budget_cap": 256,
+          "median_rel_err": 116.07352607394215,
+          "q25_rel_err": 116.07352607394215,
+          "q75_rel_err": 116.07352607394215,
+          "rmse_rel": 120.45218788885258,
+          "median_max_k": 3
+        },
+        {
+          "queries": 497,
+          "budget_cap": 512,
+          "median_rel_err": 25.21916670932228,
+          "q25_rel_err": 25.21916670932228,
+          "q75_rel_err": 25.21916670932228,
+          "rmse_rel": 26.97064392928475,
+          "median_max_k": 9
+        },
+        {
+          "queries": 1019,
+          "budget_cap": 1024,
+          "median_rel_err": 6.703926143923381,
+          "q25_rel_err": 5.0064221876644535,
+          "q75_rel_err": 7.225937698780283,
+          "rmse_rel": 6.828891543316553,
+          "median_max_k": 27
+        },
+        {
+          "queries": 2009,
+          "budget_cap": 2048,
+          "median_rel_err": 1.5732608161118797,
+          "q25_rel_err": 1.1082031987365697,
+          "q75_rel_err": 2.0341604386305483,
+          "rmse_rel": 1.8983559732710549,
+          "median_max_k": 27
+        },
+        {
+          "queries": 4019,
+          "budget_cap": 4096,
+          "median_rel_err": 0.49044598152390306,
+          "q25_rel_err": 0.20308895245168715,
+          "q75_rel_err": 0.725727353825355,
+          "rmse_rel": 0.6540165399221283,
+          "median_max_k": 61
+        },
+        {
+          "queries": 8092,
+          "budget_cap": 8192,
+          "median_rel_err": 0.1917008858884225,
+          "q25_rel_err": 0.06987622908658386,
+          "q75_rel_err": 0.31918517057270873,
+          "rmse_rel": 0.2764539631038257,
+          "median_max_k": 65
+        },
+        {
+          "queries": 16204,
+          "budget_cap": 16384,
+          "median_rel_err": 0.07330973395345641,
+          "q25_rel_err": 0.022490079171683237,
+          "q75_rel_err": 0.09859409545571186,
+          "rmse_rel": 0.086999183288299,
+          "median_max_k": 206
+        },
+        {
+          "queries": 32214,
+          "budget_cap": 32768,
+          "median_rel_err": 0.026487757169456935,
+          "q25_rel_err": 0.015402635996799984,
+          "q75_rel_err": 0.05106504469263077,
+          "rmse_rel": 0.05054374982675371,
+          "median_max_k": 505
+        }
+      ]
+    }
+  },
+  "qiskit_circuit_verification": {
+    "term_expected_principal_loss_usd": {
+      "exact": 10063513.348954106,
+      "iqae_estimate": 10105548.516668048,
+      "iqae_ci_low": 9928756.150687374,
+      "iqae_ci_high": 10282340.882648723,
+      "rel_err": 0.004176987326032682,
+      "oracle_queries": 7940,
+      "max_grover_power": 140,
+      "statevector_formula_max_diff": 1.1727285809115529e-12
+    },
+    "term_joint_attachment_probability": {
+      "exact": 0.044137768730843456,
+      "iqae_estimate": 0.04412228782561321,
+      "iqae_ci_low": 0.043267549187110725,
+      "iqae_ci_high": 0.04497702646411571,
+      "rel_err": 0.0003507405488629776,
+      "oracle_queries": 7958,
+      "max_grover_power": 102,
+      "statevector_formula_max_diff": 2.6623148130511254e-13
+    },
+    "term_portfolio_loss_exceedance_probability": {
+      "exact": 0.012046720907534034,
+      "iqae_estimate": 0.012186805354356844,
+      "iqae_ci_low": 0.011713224864899712,
+      "iqae_ci_high": 0.012660385843813975,
+      "rel_err": 0.011628429669620806,
+      "oracle_queries": 7838,
+      "max_grover_power": 159,
+      "statevector_formula_max_diff": 1.815214645262131e-13
+    },
+    "term_portfolio_stop_loss_usd": {
+      "exact": 282354.69856614096,
+      "iqae_estimate": 277252.64009446383,
+      "iqae_ci_low": 256095.2206229666,
+      "iqae_ci_high": 298410.05956596095,
+      "rel_err": 0.01806967795324993,
+      "oracle_queries": 7789,
+      "max_grover_power": 114,
+      "statevector_formula_max_diff": 1.2628786905111156e-14
+    },
+    "term_both_bonds_exhausted_probability": {
+      "exact": 3.163304630917887e-05,
+      "iqae_estimate": 2.3753508592582807e-05,
+      "iqae_ci_low": 6.845708418957312e-06,
+      "iqae_ci_high": 4.06613087662083e-05,
+      "rel_err": 0.2490919666598686,
+      "oracle_queries": 7969,
+      "max_grover_power": 94,
+      "statevector_formula_max_diff": 1.8791392053518763e-15
+    }
+  },
+  "all_scenarios_4096_queries": {
+    "adb-base": {
+      "monte_carlo": {
+        "term_expected_principal_loss_usd": 0.021595036958607688,
+        "term_joint_attachment_probability": 0.043079672138359136,
+        "term_portfolio_loss_exceedance_probability": 0.11463812252861923,
+        "term_portfolio_stop_loss_usd": 0.1564818563166541,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "scrambled_sobol": {
+        "term_expected_principal_loss_usd": 0.004423790784062612,
+        "term_joint_attachment_probability": 0.0264856780135908,
+        "term_portfolio_loss_exceedance_probability": 0.05383967948160363,
+        "term_portfolio_stop_loss_usd": 0.10460229640712193,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "stratified": {
+        "term_expected_principal_loss_usd": 0.007591887150144304,
+        "term_joint_attachment_probability": 0.02413509094746241,
+        "term_portfolio_loss_exceedance_probability": 0.029887760156366936,
+        "term_portfolio_stop_loss_usd": 0.055903401642543975,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "importance_sampling": {
+        "term_expected_principal_loss_usd": 0.006107303049492529,
+        "term_joint_attachment_probability": 0.041052628439128776,
+        "term_portfolio_loss_exceedance_probability": 0.0395408015246078,
+        "term_portfolio_stop_loss_usd": 0.03743545862983229,
+        "term_both_bonds_exhausted_probability": 0.48178537640020613
+      },
+      "iqae": {
+        "term_expected_principal_loss_usd": 0.008289017399316064,
+        "term_joint_attachment_probability": 0.004601597784720487,
+        "term_portfolio_loss_exceedance_probability": 0.021803454167810564,
+        "term_portfolio_stop_loss_usd": 0.04081946333404044,
+        "term_both_bonds_exhausted_probability": 0.34862603361371197
+      }
+    },
+    "adb-independent": {
+      "monte_carlo": {
+        "term_expected_principal_loss_usd": 0.02098853747742638,
+        "term_joint_attachment_probability": 0.10098219552859918,
+        "term_portfolio_loss_exceedance_probability": 0.15063026758294631,
+        "term_portfolio_stop_loss_usd": 0.11975264299061608,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "scrambled_sobol": {
+        "term_expected_principal_loss_usd": 0.006189950136606907,
+        "term_joint_attachment_probability": 0.047041127260315126,
+        "term_portfolio_loss_exceedance_probability": 0.15063026758294631,
+        "term_portfolio_stop_loss_usd": 0.16251769677244848,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "stratified": {
+        "term_expected_principal_loss_usd": 0.010716346848231228,
+        "term_joint_attachment_probability": 0.025030670251171585,
+        "term_portfolio_loss_exceedance_probability": 0.0480476691012693,
+        "term_portfolio_stop_loss_usd": 0.11768147408047466,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "importance_sampling": {
+        "term_expected_principal_loss_usd": 0.008087499581088115,
+        "term_joint_attachment_probability": 0.02634347422550261,
+        "term_portfolio_loss_exceedance_probability": 0.04695130807912233,
+        "term_portfolio_stop_loss_usd": 0.038230179926146066,
+        "term_both_bonds_exhausted_probability": 0.5303960768141006
+      },
+      "iqae": {
+        "term_expected_principal_loss_usd": 0.00828901739931625,
+        "term_joint_attachment_probability": 0.013050907250550445,
+        "term_portfolio_loss_exceedance_probability": 0.023548105405558146,
+        "term_portfolio_stop_loss_usd": 0.04934467106470965,
+        "term_both_bonds_exhausted_probability": 2.7183534140089476
+      }
+    },
+    "adb-common-shock": {
+      "monte_carlo": {
+        "term_expected_principal_loss_usd": 0.024748834260749725,
+        "term_joint_attachment_probability": 0.043261703395425045,
+        "term_portfolio_loss_exceedance_probability": 0.11864839365295334,
+        "term_portfolio_stop_loss_usd": 0.12862691869694576,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "scrambled_sobol": {
+        "term_expected_principal_loss_usd": 0.005098251070481248,
+        "term_joint_attachment_probability": 0.019101645400360023,
+        "term_portfolio_loss_exceedance_probability": 0.04850449720596931,
+        "term_portfolio_stop_loss_usd": 0.039398998974228744,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "stratified": {
+        "term_expected_principal_loss_usd": 0.008399628592639489,
+        "term_joint_attachment_probability": 0.01935209093343287,
+        "term_portfolio_loss_exceedance_probability": 0.045945510385510216,
+        "term_portfolio_stop_loss_usd": 0.06892566956151655,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "importance_sampling": {
+        "term_expected_principal_loss_usd": 0.009004209769644838,
+        "term_joint_attachment_probability": 0.0276341072976646,
+        "term_portfolio_loss_exceedance_probability": 0.03364227327216952,
+        "term_portfolio_stop_loss_usd": 0.03502954078077761,
+        "term_both_bonds_exhausted_probability": 0.31800466121285853
+      },
+      "iqae": {
+        "term_expected_principal_loss_usd": 0.008289017399315876,
+        "term_joint_attachment_probability": 0.007959029068212548,
+        "term_portfolio_loss_exceedance_probability": 0.010401565354229893,
+        "term_portfolio_stop_loss_usd": 0.03213863162967688,
+        "term_both_bonds_exhausted_probability": 0.1653044493496712
+      }
+    },
+    "adb-rain-stress": {
+      "monte_carlo": {
+        "term_expected_principal_loss_usd": 0.0233443935890006,
+        "term_joint_attachment_probability": 0.04719047463068394,
+        "term_portfolio_loss_exceedance_probability": 0.09475176498706618,
+        "term_portfolio_stop_loss_usd": 0.16177428141981454,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "scrambled_sobol": {
+        "term_expected_principal_loss_usd": 0.004876220967233171,
+        "term_joint_attachment_probability": 0.012542855526345171,
+        "term_portfolio_loss_exceedance_probability": 0.057802857435517864,
+        "term_portfolio_stop_loss_usd": 0.10199172834503849,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "stratified": {
+        "term_expected_principal_loss_usd": 0.010889774213490907,
+        "term_joint_attachment_probability": 0.019316132771917523,
+        "term_portfolio_loss_exceedance_probability": 0.055824728495667116,
+        "term_portfolio_stop_loss_usd": 0.05776406918205439,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "importance_sampling": {
+        "term_expected_principal_loss_usd": 0.006711435821496641,
+        "term_joint_attachment_probability": 0.019481070262745405,
+        "term_portfolio_loss_exceedance_probability": 0.028310611670271046,
+        "term_portfolio_stop_loss_usd": 0.035895997574671254,
+        "term_both_bonds_exhausted_probability": 0.19867666064682615
+      },
+      "iqae": {
+        "term_expected_principal_loss_usd": 0.00792607734757589,
+        "term_joint_attachment_probability": 0.0058539073264363105,
+        "term_portfolio_loss_exceedance_probability": 0.01658856729432407,
+        "term_portfolio_stop_loss_usd": 0.04489829436235118,
+        "term_both_bonds_exhausted_probability": 0.16347473652581662
+      }
+    },
+    "adb-rain-cover": {
+      "monte_carlo": {
+        "term_expected_principal_loss_usd": 0.019891865903618786,
+        "term_joint_attachment_probability": 0.043079672138359136,
+        "term_portfolio_loss_exceedance_probability": 0.15142743792490812,
+        "term_portfolio_stop_loss_usd": 0.1858525521163378,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "scrambled_sobol": {
+        "term_expected_principal_loss_usd": 0.004464804704850011,
+        "term_joint_attachment_probability": 0.0264856780135908,
+        "term_portfolio_loss_exceedance_probability": 0.09281474587734513,
+        "term_portfolio_stop_loss_usd": 0.1640880175880433,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "stratified": {
+        "term_expected_principal_loss_usd": 0.004956068178254864,
+        "term_joint_attachment_probability": 0.02413509094746241,
+        "term_portfolio_loss_exceedance_probability": 0.04364337205697807,
+        "term_portfolio_stop_loss_usd": 0.07019475065554512,
+        "term_both_bonds_exhausted_probability": 1.0
+      },
+      "importance_sampling": {
+        "term_expected_principal_loss_usd": 0.006713597803299718,
+        "term_joint_attachment_probability": 0.034731811830661236,
+        "term_portfolio_loss_exceedance_probability": 0.043133439267704965,
+        "term_portfolio_stop_loss_usd": 0.039147557130592675,
+        "term_both_bonds_exhausted_probability": 0.22928006884628788
+      },
+      "iqae": {
+        "term_expected_principal_loss_usd": 0.008473483706157515,
+        "term_joint_attachment_probability": 0.004601597784720487,
+        "term_portfolio_loss_exceedance_probability": 0.022326569872480044,
+        "term_portfolio_stop_loss_usd": 0.05142573734448491,
+        "term_both_bonds_exhausted_probability": 0.34862603361371197
+      }
+    }
+  }
+}
